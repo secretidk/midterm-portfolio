@@ -6,7 +6,7 @@ export default function About() {
           About Me
         </h2>
         <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
-          I am currently a student learning Web Programming. I plan to constantly improve my skills andexpanding my tech stack. 
+          I am currently a student learning Web Programming. I plan to constantly improve my skills and expanding my tech stack. 
           When I'm not coding, you can usually find me doomscrolling.
         </p>
         
