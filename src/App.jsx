@@ -30,7 +30,7 @@ function App() {
     
     <div className="min-h-screen bg-green-300 text-purple-950 dark:bg-indigo-950 dark:text-green-500 transition-colors duration-300">
       
-      {/*Passed the props to Navbar */}
+      {/*Passed the propertiess to Navbar */}
       <Navbar isDark={isDark} toggleTheme={toggleTheme} />
       
       <main className="flex flex-col gap-12 pb-12">
