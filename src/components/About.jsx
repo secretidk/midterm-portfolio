@@ -1,7 +1,24 @@
 export default function About() {
-    return (
-        <section className="p-10 text-center">
-            <h2 className="text-2xl font-bold mb-4">About Me</h2>
-        </section>
-    );
+  return (
+    <section className="max-w-4xl mx-auto px-4 py-12">
+      <div className="bg-white dark:bg-gray-900 border border-emerald-200 dark:border-indigo-900 rounded-2xl p-8 shadow-sm transition-colors">
+        <h2 className="text-3xl font-bold mb-6 text-indigo-950 dark:text-emerald-400">
+          About Me
+        </h2>
+        <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
+          I am currently a student learning Web Programming. I plan to constantly improve my skills andexpanding my tech stack. 
+          When I'm not coding, you can usually find me doomscrolling.
+        </p>
+        
+        <h3 className="text-xl font-semibold mb-4 text-indigo-900 dark:text-emerald-300">My Skills</h3>
+        <div className="flex flex-wrap gap-3">
+          {["HTML", "CSS", "JavaScript", "React", "Tailwind CSS", "Git", "Outsystems", "Doomscrolling"].map((skill) => (
+            <span key={skill} className="bg-indigo-100 text-indigo-900 dark:bg-indigo-950 dark:text-emerald-400 px-4 py-2 rounded-full text-sm font-medium border border-indigo-200 dark:border-indigo-800">
+              {skill}
+            </span>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
 }
