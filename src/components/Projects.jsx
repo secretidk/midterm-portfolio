@@ -52,16 +52,16 @@ export default function Projects() {
       <div className="flex flex-wrap gap-3 mb-8">
         {allTags.map((tag) => (
           <button
-            key={tag}
-            onClick={() => { setSelectedTag(tag); setActiveIndex(0); }} // Reset index on tag click
-            className={`px-4 py-2 rounded-full text-sm font-medium transition-colors border ${
-              selectedTag === tag
-                ? "bg-indigo-950 text-emerald-400 border-indigo-950 dark:bg-emerald-600 dark:text-gray-950 dark:border-emerald-600"
-                : "bg-transparent text-gray-700 dark:text-gray-300 border-gray-300 dark:border-gray-700 hover:bg-emerald-100 dark:hover:bg-gray-800"
-            }`}
-          >
-            {tag}
-          </button>
+              key={tag}
+              onClick={() => setSelectedTag(tag)}
+              className={`px-4 py-2 rounded-full text-sm font-medium transition-colors border ${
+                selectedTag === tag
+                  ? "bg-indigo-950 text-emerald-400 border-indigo-950 dark:bg-emerald-600 border-indigo-900 dark:text-gray-300 dark:border-gray-700 dark:hover:bg-gray-800" // Selected (unchanged)
+                  : "bg-white text-indigo-950 border-indigo-200 hover:bg-emerald-50 dark:bg-emerald-600 text-gray-950 dark:border-emerald-600" // Unselected
+              }`}
+            >
+              {tag}
+            </button>
         ))}
       </div>
 
