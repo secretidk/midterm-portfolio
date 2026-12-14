@@ -56,8 +56,8 @@ export default function Projects() {
               onClick={() => setSelectedTag(tag)}
               className={`px-4 py-2 rounded-full text-sm font-medium transition-colors border ${
                 selectedTag === tag
-                  ? "bg-indigo-950 text-emerald-400 border-indigo-950 dark:bg-emerald-600 border-indigo-900 dark:text-gray-300 dark:border-gray-700 dark:hover:bg-gray-800" // Selected (unchanged)
-                  : "bg-white text-indigo-950 border-indigo-200 hover:bg-emerald-50 dark:bg-emerald-600 text-gray-950 dark:border-emerald-600" // Unselected
+                  ? "bg-indigo-950 text-emerald-400 border-indigo-950 dark:bg-emerald-600 border-indigo-900 text-gray-300 hover:bg-gray-800 " // Selected (unchanged)
+                  : "bg-white text-indigo-950 border-indigo-950 hover:bg-emerald-50 dark:bg-emerald-600 text-gray-950 border-emerald-600 " // Unselected
               }`}
             >
               {tag}
@@ -67,7 +67,7 @@ export default function Projects() {
 
       {/* The Carousel UI */}
       {filteredProjects.length === 0 ? (
-        <p className="text-gray-500 dark:text-gray-400">No projects found matching your search.</p>
+        <p className="text-gray-500 dark:text-gray-400 flex flex-col items-center ">No projects found matching your search.</p>
       ) : (
         <div className="flex flex-col items-center">
           {/* Only renders  ONE active project */}

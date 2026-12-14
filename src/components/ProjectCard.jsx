@@ -1,15 +1,15 @@
 export default function ProjectCard({ project }) {
   return (
-    <div className="bg-white dark:bg-gray-900 border border-indigo-200 dark:border-indigo-900 rounded-lg shadow-sm hover:shadow-lg transition-shadow duration-300 overflow-hidden">
+    <div className="group bg-white dark:bg-gray-900 border border-indigo-200 dark:border-indigo-900 rounded-lg shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-indigo-400 dark:hover:border-emerald-500 transition-all duration-300 overflow-hidden">
       
       <div className="flex flex-col md:flex-row gap-6 p-6">
         
         {/* Image */}
-        <div className="w-full md:w-1/3 shrink-0">
+        <div className="w-full md:w-1/3 shrink-0 overflow-hidden rounded-lg">
           <img 
               src={project.image ? `${import.meta.env.BASE_URL}${project.image}` : "https://placehold.co/600x400/1e1b4b/34d399?text=Project+Image"} 
               alt={project.title} 
-              className="w-full h-48 md:h-full object-cover rounded-lg border border-indigo-100 dark:border-indigo-800"
+              className="w-full h-48 md:h-full object-cover rounded-lg border border-indigo-100 dark:border-indigo-800 group-hover:scale-105 transition-transform duration-300"
             />
         </div>
 
@@ -27,7 +27,8 @@ export default function ProjectCard({ project }) {
               {project.tags.map((tag, index) => (
                 <span 
                   key={index} 
-                  className="inline-block bg-emerald-100 text-emerald-800 dark:bg-indigo-950 dark:text-emerald-400 text-xs font-semibold px-2.5 py-1 rounded-md border border-emerald-300 dark:border-indigo-700"
+                  className="inline-block bg-emerald-100 text-emerald-800 dark:bg-indigo-950 dark:text-emerald-400 text-xs font-semibold px-2.5 py-1 rounded-md border border-emerald-300 dark:border-indigo-700 hover:bg-emerald-200 dark:hover:bg-indigo-900 hover:border-emerald-500 transition-colors duration-200 cursor-default
+"
                 >
                   {tag}
                 </span>
